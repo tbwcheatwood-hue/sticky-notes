@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Sticky Notes
+GenericName=Sticky Notes
+Comment=Fast, minimalist, local-first sticky notes — no cloud, no telemetry
+Exec=/home/monolith/sticky-notes/scripts/launch.sh
+Icon=sticky-notes
+Terminal=false
+Categories=Utility;
+StartupNotify=true
+StartupWMClass=Sticky Notes
